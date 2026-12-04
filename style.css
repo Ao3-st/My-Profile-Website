@@ -275,16 +275,33 @@ a {
 
 
 /* スマホ対応 */
-
 @media (max-width: 700px) {
-
     body {
         padding: 20px 12px;
+        font-size: 14px;
     }
 
     .profile-card {
-        padding: 30px 22px;
+        max-width: 600px;
+        padding: 25px 20px;
         margin: 10px auto;
+    }
+
+    /* 文字サイズ */
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 15px;
+    }
+
+    p, ul, li {
+        font-size: 14px;
     }
 
     /* GUIDELINE */
@@ -292,25 +309,45 @@ a {
         gap: 35px;
     }
 
-    /* キャラクター一覧 */
+    /* キャラクター */
     .character-list {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px 12px;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 12px 6px;
     }
 
     .character img {
-        width: 80px;
-        height: 80px;
+        width: 100%;
+        max-width: 80px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .character p {
+        font-size: 12px;
     }
 
     /* SNS */
     .sns-list {
-        justify-content: flex-start;
-        gap: 20px;
+        justify-content: center;
+        gap: 15px;
     }
 
     .sns-item img {
-        width: 80px;
-        height: 80px;
+        width: 65px;
+        height: 65px;
+    }
+
+    .sns-item p {
+        font-size: 13px;
+    }
+
+    /* シナリオカード */
+    .scenario-card {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .scenario-description p {
+        font-size: 15px;
     }
 }
