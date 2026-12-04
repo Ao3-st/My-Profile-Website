@@ -278,6 +278,21 @@ a {
 
 @media (max-width: 700px) {
 
+    body {
+        padding: 20px 12px;
+    }
+
+    .profile-card {
+        padding: 30px 22px;
+        margin: 10px auto;
+    }
+
+    /* GUIDELINE */
+    .text-row {
+        gap: 35px;
+    }
+
+    /* キャラクター一覧 */
     .character-list {
         grid-template-columns: repeat(3, 1fr);
         gap: 20px 12px;
@@ -288,8 +303,9 @@ a {
         height: 80px;
     }
 
+    /* SNS */
     .sns-list {
-        justify-content: center;
+        justify-content: flex-start;
         gap: 20px;
     }
 
