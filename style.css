@@ -9,10 +9,14 @@ body {
 
     color: #1f303a;
     font-family: "游ゴシック", "Yu Gothic", sans-serif;
+    font-size: 18px;
     font-weight: 500;
+    line-height: 1.8;
+
     margin: 0;
     padding: 40px 60px;
 }
+
 
 /* プロフィールアイコンだけ中央 */
 .profile-card > img {
@@ -32,12 +36,15 @@ body {
 h1 {
     color: #9CCFE5;
     font-size: 32px;
+    font-weight: 700;
     text-align: center;
 }
 
 /* 小見出し */
 h2 {
     color: #9CCFE5;
+    font-size: 24px;
+    font-weight: 700;
     border-bottom: 2px solid #DCEFF8;
     margin: 50px 0 20px;
 }
@@ -49,6 +56,8 @@ h2::before {
 /* 太文字 */
 h3 {
     color: #ecb7ca;
+    font-size: 18px;
+    font-weight: 600;
 }
 
 ul p {
@@ -90,6 +99,7 @@ a {
     display: flex;
     gap: 20px;
     align-items: center;
+    font-size: 16px;
 }
 
 /* SNSそれぞれ */
@@ -116,7 +126,6 @@ a {
 
 /* SNS名 */
 .sns-item p {
-    margin-top: 8px;
     text-align: center;
 }
 
@@ -182,6 +191,7 @@ a {
 .character {
     text-align: center;
     width: calc((100% - 80px) / 5);
+    font-size: 16px;
 }
 
 .character img {
