@@ -279,16 +279,22 @@ a {
 @media (max-width: 700px) {
 
     body {
-        padding: 30px 30px;
+        padding: 20px 16px;
+        font-size: 16px;
     }
 
     .profile-card {
-        padding: 25px 25px;
+        padding: 22px 18px;
         margin: 10px auto;
     }
 
+    /* スマホ用の文字サイズ */
+    p, ul, li {
+        font-size: 16px;
+    }
+
     .text-row {
-        gap: 35px;
+        gap: 24px;
     }
 
     .character-list {
