@@ -1,5 +1,6 @@
 
 /* ページ全体 */
+
 body {
     background-image: url("images/christian-sogaard-k_fU0rv-wxY-unsplash.jpg");
     background-size: cover;
@@ -18,19 +19,20 @@ body {
 }
 
 
-/* プロフィールアイコンだけ中央 */
-.profile-card > img {
-    display: block;
-    margin: 0 auto;
+/* プロフィールカード */
+
+.profile-card {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 40px 50px;
+
+    background-color: rgba(255, 255, 255, 0.959);
+    border: 1px solid #d9edf7;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(100, 160, 190, 0.2);
 }
 
-/* シナリオカードのアイコン */
-.scenario-card img {
-    width: 60px;
-    height: 60px;
-    object-fit: contain;
-    margin: 0;
-}
+/* 見出し */
 
 /* 大見出し */
 h1 {
@@ -40,12 +42,14 @@ h1 {
     text-align: center;
 }
 
-/* 小見出し */
+/* 中見出し */
 h2 {
     color: #9CCFE5;
     font-size: 24px;
     font-weight: 700;
+
     border-bottom: 2px solid #DCEFF8;
+
     margin: 50px 0 20px;
 }
 
@@ -53,11 +57,18 @@ h2::before {
     content: "❄ ";
 }
 
-/* 太文字 */
+/* 小見出し */
 h3 {
     color: #ecb7ca;
     font-size: 18px;
     font-weight: 600;
+}
+
+
+/* 文章・リスト */
+
+p {
+    font-size: 18px;
 }
 
 ul {
@@ -65,11 +76,56 @@ ul {
     font-size: 18px;
 }
 
-li  {
+li {
     font-size: 18px;
 }
 
-/* テキスト配置 */
+
+/* プロフィール画像 */
+
+.profile-card > img {
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    display: block;
+    margin: 0 auto;
+}
+
+
+/* ABOUT ME */
+
+/* 大項目の余白 */
+.about-list > li {
+    margin-top: 10px;
+    margin-bottom: 18px;
+}
+
+/* 小項目の余白 */
+.about-list ul li {
+    margin-bottom: 0px;
+}
+
+/* 事項と説明文 */
+.about-note {
+    margin-top: -18px;
+}
+
+/* 事項 */
+.about-heading {
+    margin-bottom: 0;
+}
+
+/* 説明文 */
+.about-note p:last-child {
+    margin-top: 0;
+}
+
+
+/* GUIDELINE */
+
 .text-row {
     display: flex;
     gap: 80px;
@@ -85,26 +141,26 @@ li  {
     margin-top: 0;
 }
 
-/* 画像 */
-img {
-    width: 120px;
-    height: 120px;
-    border-radius: 50%;
-    object-fit: cover;
+.guideline-description {
+    margin-top: 20px;
 }
 
+
 /* リンク */
+
 a {
     color: #4b7e9e;
     text-decoration: none;
 }
+
+
+/* SNS */
 
 /* SNS全体 */
 .sns-list {
     display: flex;
     gap: 20px;
     align-items: center;
-    font-size: 16px;
 }
 
 /* SNSそれぞれ */
@@ -118,6 +174,7 @@ a {
 .sns-item img {
     width: 100px;
     height: 100px;
+
     border-radius: 50%;
     object-fit: cover;
     box-sizing: border-box;
@@ -132,18 +189,16 @@ a {
 /* SNS名 */
 .sns-item p {
     text-align: center;
+    font-size: 16px;
 }
 
-.profile-card {
-    max-width: 600px;
-    margin: 40px auto;
-    padding: 40px 50px;
-
-    background-color: rgba(255, 255, 255, 0.959);
-    border: 1px solid #d9edf7;
-    border-radius: 20px;
-    box-shadow: 0 4px 20px rgba(100, 160, 190, 0.2);
+/* マウスを乗せたとき */
+.sns-item img:hover {
+    background-color: #bce7fa;
 }
+
+
+/* SCENARIO LOG */
 
 /* シナリオカード */
 .scenario-card {
@@ -152,6 +207,7 @@ a {
     gap: 20px;
 
     padding: 15px 20px;
+
     background-color: #DCEFF8;
     border-radius: 15px;
 
@@ -159,51 +215,48 @@ a {
     color: #40566a;
 }
 
-/* アイコン */
+/* シナリオアイコン */
 .scenario-card img {
     width: 60px;
     height: 60px;
+
+    border-radius: 0;
     object-fit: contain;
 }
 
 /* 説明文 */
-.scenario-description h3 {
-    margin: 0;
-    color: #559bc4;
-}
-
 .scenario-description p {
     margin: 5px 0 0;
     font-size: 20px;
 }
 
 /* マウスを乗せたとき */
-.sns-item img:hover {
-    background-color: #bce7fa;
-}
 .scenario-card:hover {
     background-color: #bce7fa;
 }
 
-/* キャラクター */
+
+/* MY CHARACTERS */
+
+/* キャラクター一覧 */
 .character-list {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
     gap: 20px;
-    row-gap: 0px;
-    flex-wrap: wrap;
 }
 
+/* キャラクターそれぞれ */
 .character {
     text-align: center;
-    width: calc((100% - 80px) / 5);
-    font-size: 16px;
+    min-width: 0;
 }
 
+/* キャラクターアイコン */
 .character img {
     width: 100px;
     height: 100px;
-    box-sizing: border-box;
 
+    box-sizing: border-box;
     border-radius: 50%;
     object-fit: cover;
 
@@ -214,7 +267,87 @@ a {
     padding: 5px;
 }
 
-.break {
-    flex-basis: 100%;
-    height: 0;
+/* キャラクター名 */
+.character p {
+    font-size: 16px;
+    margin: 8px 0 0;
+}
+
+
+/* スマホ対応 */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .profile-card {
+        padding: 25px 20px;
+        margin: 10px auto;
+    }
+
+    .text-row {
+        gap: 35px;
+    }
+
+    .character-list {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px 10px;
+    }
+
+    .character img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .sns-list {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .sns-item img {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+
+/* 小さいスマホ対応 */
+
+@media (max-width: 380px) {
+
+    .profile-card {
+        padding: 20px 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .text-row {
+        gap: 20px;
+    }
+
+    .sns-list {
+        gap: 12px;
+    }
+
+    .sns-item img {
+        width: 70px;
+        height: 70px;
+    }
+}
+
+/* プロフィールカード内の左寄せを統一 */
+.profile-card {
+    text-align: left;
+}
+
+.profile-card h1 {
+    text-align: center;
 }
