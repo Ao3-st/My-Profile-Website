@@ -60,8 +60,13 @@ h3 {
     font-weight: 600;
 }
 
-ul p {
+ul {
     margin-top: 0;
+    font-size: 18px;
+}
+
+li  {
+    font-size: 18px;
 }
 
 /* テキスト配置 */
