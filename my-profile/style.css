@@ -1,0 +1,205 @@
+
+/* ページ全体 */
+body {
+    background-image: url("images/christian-sogaard-k_fU0rv-wxY-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: #1f303a;
+    font-family: "游ゴシック", "Yu Gothic", sans-serif;
+    font-weight: 500;
+    margin: 0;
+    padding: 40px 60px;
+}
+
+/* プロフィールアイコンだけ中央 */
+.profile-card > img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* シナリオカードのアイコン */
+.scenario-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin: 0;
+}
+
+/* 大見出し */
+h1 {
+    color: #9CCFE5;
+    font-size: 32px;
+    text-align: center;
+}
+
+/* 小見出し */
+h2 {
+    color: #9CCFE5;
+    border-bottom: 2px solid #DCEFF8;
+    margin: 50px 0 20px;
+}
+
+h2::before {
+    content: "❄ ";
+}
+
+/* 太文字 */
+h3 {
+    color: #ecb7ca;
+}
+
+ul p {
+    margin-top: 0;
+}
+
+/* テキスト配置 */
+.text-row {
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+.text-row h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.text-row ul {
+    margin-top: 0;
+}
+
+/* 画像 */
+img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* リンク */
+a {
+    color: #4b7e9e;
+    text-decoration: none;
+}
+
+/* SNS全体 */
+.sns-list {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/* SNSそれぞれ */
+.sns-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* SNSアイコン */
+.sns-item img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-sizing: border-box;
+
+    display: block;
+    margin: 0 auto;
+
+    border: 3px solid #c8e3f2;
+    padding: 5px;
+}
+
+/* SNS名 */
+.sns-item p {
+    margin-top: 8px;
+    text-align: center;
+}
+
+.profile-card {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 40px 50px;
+
+    background-color: rgba(255, 255, 255, 0.959);
+    border: 1px solid #d9edf7;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(100, 160, 190, 0.2);
+}
+
+/* シナリオカード */
+.scenario-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 15px 20px;
+    background-color: #DCEFF8;
+    border-radius: 15px;
+
+    text-decoration: none;
+    color: #40566a;
+}
+
+/* アイコン */
+.scenario-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* 説明文 */
+.scenario-description h3 {
+    margin: 0;
+    color: #559bc4;
+}
+
+.scenario-description p {
+    margin: 5px 0 0;
+    font-size: 20px;
+}
+
+/* マウスを乗せたとき */
+.sns-item img:hover {
+    background-color: #bce7fa;
+}
+.scenario-card:hover {
+    background-color: #bce7fa;
+}
+
+/* キャラクター */
+.character-list {
+    display: flex;
+    gap: 20px;
+    row-gap: 0px;
+    flex-wrap: wrap;
+}
+
+.character {
+    text-align: center;
+    width: calc((100% - 80px) / 5);
+}
+
+.character img {
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    display: block;
+    margin: 0 auto;
+
+    border: 3px solid #c8e3f2;
+    padding: 5px;
+}
+
+.break {
+    flex-basis: 100%;
+    height: 0;
+}
