@@ -272,3 +272,129 @@ a {
     font-size: 16px;
     margin: 8px 0 0;
 }
+
+
+
+
+
+/* スマホ対応 */
+@media (max-width: 700px) {
+
+    /* ページ全体 */
+    body {
+        padding: 20px 12px;
+        font-size: 18px;
+        line-height: 1.8;
+        background-attachment: scroll;
+    }
+
+    /* プロフィールカード */
+    .profile-card {
+        width: 100%;
+        max-width: 600px;
+        box-sizing: border-box;
+
+        padding: 30px 24px;
+        margin: 10px auto;
+    }
+
+    /* 見出し */
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+        margin: 40px 0 20px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    /* 文章・リスト */
+    p, ul, li {
+        font-size: 17px;
+    }
+
+    /* GUIDELINE */
+    .text-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px 35px;
+    }
+
+    .text-row > div {
+        min-width: 0;
+    }
+
+    .text-row ul {
+        padding-left: 20px;
+    }
+
+    /* SNS */
+    .sns-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .sns-item {
+        min-width: 0;
+    }
+
+    .sns-item img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .sns-item p {
+        font-size: 15px;
+    }
+
+    /* シナリオカード */
+    .scenario-card {
+        gap: 15px;
+        padding: 15px;
+        min-width: 0;
+    }
+
+    .scenario-card img {
+        width: 55px;
+        height: 55px;
+        flex-shrink: 0;
+    }
+
+    .scenario-description {
+        min-width: 0;
+    }
+
+    .scenario-description p {
+        font-size: 17px;
+        overflow-wrap: anywhere;
+    }
+
+    /* キャラクター一覧 */
+    .character-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px 10px;
+    }
+
+    .character {
+        min-width: 0;
+    }
+
+    .character img {
+        width: 100%;
+        max-width: 100px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .character p {
+        font-size: 15px;
+        overflow-wrap: anywhere;
+    }
+
+}
