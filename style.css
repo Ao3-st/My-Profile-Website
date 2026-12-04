@@ -279,11 +279,11 @@ a {
 @media (max-width: 700px) {
 
     body {
-        padding: 20px 12px;
+        padding: 30px 30px;
     }
 
     .profile-card {
-        padding: 25px 20px;
+        padding: 25px 25px;
         margin: 10px auto;
     }
 
@@ -293,7 +293,7 @@ a {
 
     .character-list {
         grid-template-columns: repeat(3, 1fr);
-        gap: 20px 10px;
+        gap: 20px 12px;
     }
 
     .character img {
@@ -310,44 +310,4 @@ a {
         width: 80px;
         height: 80px;
     }
-}
-
-
-/* 小さいスマホ対応 */
-
-@media (max-width: 380px) {
-
-    .profile-card {
-        padding: 20px 14px;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
-
-    h2 {
-        font-size: 22px;
-    }
-
-    .text-row {
-        gap: 20px;
-    }
-
-    .sns-list {
-        gap: 12px;
-    }
-
-    .sns-item img {
-        width: 70px;
-        height: 70px;
-    }
-}
-
-/* プロフィールカード内の左寄せを統一 */
-.profile-card {
-    text-align: left;
-}
-
-.profile-card h1 {
-    text-align: center;
 }
